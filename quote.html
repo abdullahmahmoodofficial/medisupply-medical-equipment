@@ -1,0 +1,155 @@
+<!doctype html>
+<!--
+  MediSupply Medical Equipment — Website #15 of the 100 Websites Challenge
+  Built by Abdullah Mahmood. See README.md for details.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light dark" />
+<link rel="icon" href="data:," />
+<title>Request a Quotation — MediSupply Medical Equipment | #15</title>
+<meta name="description" content="Request a written quotation from MediSupply, Lahore — pick your equipment and quantity, see the estimated total live, get a quote reference and WhatsApp confirmation." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+<div class="info-strip">
+  <div class="wrap">
+    <span><span class="pulse"></span>&nbsp; <b>Free delivery &amp; installation</b> on all equipment across Lahore.</span>
+    <span>Sales: <a href="tel:+923007654321">0300 765 4321</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="index.html" aria-label="MediSupply Medical Equipment home">
+      <span class="logo-mark" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 24 24" fill="#fff"><path d="M10 3h4a1 1 0 0 1 1 1v4h4a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1h-4v4a1 1 0 0 1-1 1h-4a1 1 0 0 1-1-1v-4H5a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1h4V4a1 1 0 0 1 1-1Z"/></svg></span>
+      <span><b>MediSupply</b><small>MEDICAL EQUIPMENT</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html" data-page="index">Home</a>
+      <a href="products.html" data-page="products">Products</a>
+      <a href="categories.html" data-page="categories">Categories</a>
+      <a href="quote.html" data-page="quote" class="active">Get a Quote</a>
+      <a href="about.html" data-page="about">About</a>
+      <a href="contact.html" data-page="contact">Contact</a>
+    </nav>
+    <span class="challenge-tag">100 WEBSITES CHALLENGE · #15</span>
+    <a class="btn btn-primary" href="quote.html">Get a Quote</a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+
+<div class="page-hero"><div class="wrap"><span class="chip">Quotation Request</span><h1>Get a written quotation in 24 hours</h1><p class="lead">Pick your equipment and quantity — you will see the estimated total instantly, get a quote reference, and our sales team sends the written quotation within one working day.</p></div></div>
+<section class="block alt" id="quote">
+  <div class="wrap">
+    <div class="steps" aria-label="How quotation works">
+      <div class="step"><b>1</b><span><strong>Pick product &amp; quantity</strong><small>Twelve products with clear prices in rupees.</small></span></div>
+      <div class="step"><b>2</b><span><strong>Add installation &amp; delivery</strong><small>See the estimated total update live as you pick.</small></span></div>
+      <div class="step"><b>3</b><span><strong>Send &amp; get your reference</strong><small>We send the written quotation within 24 hours — or tap WhatsApp to send it instantly.</small></span></div>
+    </div>
+    <div class="book-grid">
+      <form class="panel" id="quoteForm" novalidate>
+        <h3>Quotation details</h3>
+        <p class="sub">Fields marked * are required. For urgent orders, please call <a href="tel:+923007654321"><b>0300 765 4321</b></a>.</p>
+        <div class="f-grid">
+          <div><label class="fl" for="custName">Your name *</label><input id="custName" required placeholder="e.g. Dr. Ali Hassan" /></div>
+          <div><label class="fl" for="orgName">Hospital / clinic name *</label><input id="orgName" required placeholder="e.g. City Care Hospital" /></div>
+          <div><label class="fl" for="phone">Mobile number *</label><input id="phone" required inputmode="tel" placeholder="03XX XXXXXXX" /></div>
+          <div><label class="fl" for="product">Product *</label>
+            <select id="product">
+              <option value="1850000" data-label="Digital Ultrasound Machine">Digital Ultrasound Machine — Rs. 1,850,000</option>
+              <option value="285000" data-label="Patient Monitor 5-Parameter">Patient Monitor 5-Parameter — Rs. 285,000</option>
+              <option value="4500000" data-label="Digital X-Ray System">Digital X-Ray System — Rs. 4,500,000</option>
+              <option value="145000" data-label="12-Lead ECG Machine">12-Lead ECG Machine — Rs. 145,000</option>
+              <option value="2950000" data-label="ICU Ventilator">ICU Ventilator — Rs. 2,950,000</option>
+              <option value="3200000" data-label="Anaesthesia Machine">Anaesthesia Machine — Rs. 3,200,000</option>
+              <option value="185000" data-label="Oxygen Concentrator 10L">Oxygen Concentrator 10L — Rs. 185,000</option>
+              <option value="95000" data-label="Infusion Pump">Infusion Pump — Rs. 95,000</option>
+              <option value="125000" data-label="Laboratory Centrifuge">Laboratory Centrifuge — Rs. 125,000</option>
+              <option value="165000" data-label="Electric Hospital Bed">Electric Hospital Bed — Rs. 165,000</option>
+              <option value="240000" data-label="Autoclave Sterilizer 24L">Autoclave Sterilizer 24L — Rs. 240,000</option>
+              <option value="48000" data-label="Examination Couch">Examination Couch — Rs. 48,000</option>
+            </select>
+          </div>
+          <div><label class="fl" for="qty">Quantity *</label>
+            <select id="qty">
+              <option value="1">1 unit</option><option value="2">2 units</option><option value="3">3 units</option>
+              <option value="5">5 units</option><option value="10">10 units</option>
+            </select>
+          </div>
+          <div><label class="fl" for="city">Delivery city *</label>
+            <select id="city">
+              <option value="0" data-label="Lahore — Free">Lahore — Free delivery</option>
+              <option value="5000" data-label="Islamabad / Rawalpindi">Islamabad / Rawalpindi — Rs. 5,000</option>
+              <option value="8000" data-label="Karachi">Karachi — Rs. 8,000</option>
+              <option value="4000" data-label="Faisalabad">Faisalabad — Rs. 4,000</option>
+              <option value="4000" data-label="Multan">Multan — Rs. 4,000</option>
+              <option value="10000" data-label="Other city">Other city — Rs. 10,000</option>
+            </select>
+          </div>
+          <div class="full">
+            <label class="fl">Extras</label>
+            <div class="pet-pick" id="extraPick">
+              <button type="button" class="active" data-extra="install" data-price="15000">🔧 Installation &amp; Training — Rs. 15,000</button>
+              <button type="button" data-extra="warranty" data-price="20000">🛡️ Extra 1-Year Warranty — Rs. 20,000</button>
+            </div>
+          </div>
+          <div class="full"><label class="fl" for="notes">Anything else? (other items, budget, needed-by date)</label><textarea id="notes" rows="3" placeholder="e.g. We also need 2 bedside lockers, and delivery before the 25th…"></textarea></div>
+        </div>
+        <button class="btn btn-primary" type="submit" style="margin-top:20px;width:100%;justify-content:center">Request My Quotation →</button>
+        <div class="success" id="successBox" role="status"></div>
+        <p id="waWrap" hidden style="margin-top:14px"><a class="btn btn-primary" id="waLink" href="#" target="_blank" rel="noopener">Send quote request on WhatsApp →</a></p>
+      </form>
+
+      <aside class="summary" aria-label="Quote summary">
+        <h3>Your quote summary</h3>
+        <div class="sum-row"><span>Product</span><b id="sumProduct">Digital Ultrasound Machine</b></div>
+        <div class="sum-row"><span>Quantity</span><b id="sumQty">1 unit</b></div>
+        <div class="sum-row"><span>Delivery</span><b id="sumCity">Lahore — Free</b></div>
+        <div class="sum-row"><span>Extras</span><b id="sumExtras">Installation &amp; Training</b></div>
+        <div class="sum-total"><span>Estimated total</span><span id="sumTotal">Rs. 1,865,000</span></div>
+        <p style="font-size:13.5px;color:var(--muted);margin:10px 0 0">Estimate only — the written quotation is confirmed by our sales team within 24 hours and is valid for 14 days. Installation in Lahore is free with orders over Rs. 500,000.</p>
+        <hr style="border:0;border-top:1px dashed color-mix(in srgb, var(--teal) 30%, transparent);margin:18px 0" />
+        <h3 style="font-size:16px">Need help choosing?</h3>
+        <p style="font-size:14.5px;margin:6px 0 12px">Call or WhatsApp our sales team and we'll help you pick the right machine.</p>
+        <a class="btn btn-ghost" href="tel:+923007654321" style="width:100%;justify-content:center">☎ 0300 765 4321 (Sales)</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+</main>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>MediSupply Medical Equipment</h4>
+        <p>Quality medical equipment for hospitals, clinics and labs across Pakistan — genuine products, honest prices and after-sales service you can rely on.</p>
+        <p style="margin-top:14px"><b style="color:#fff">Sales Helpline:</b><br /><a href="tel:+923007654321" style="display:inline;font-size:19px;font-weight:800;color:#fff">0300 765 4321</a></p>
+      </div>
+      <div><h4>Products</h4>
+        <a href="products.html">Diagnostics</a><a href="products.html">Life Support</a><a href="products.html">Laboratory</a><a href="products.html">Hospital Furniture</a><a href="quote.html">Get a Quote</a>
+      </div>
+      <div><h4>Company</h4>
+        <a href="about.html">About Us</a><a href="about.html">Service Plans</a><a href="categories.html">Categories</a><a href="contact.html">Hours &amp; Location</a>
+      </div>
+      <div><h4>Contact</h4>
+        <a href="tel:+923007654321">0300 765 4321 (Sales)</a><a href="mailto:sales@medisupply.pk">sales@medisupply.pk</a><a href="contact.html">Johar Town, Lahore</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 MediSupply Medical Equipment. All rights reserved.</span>
+      <span>Website #15 — 100 Websites Challenge · Built by Abdullah Mahmood</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/js/script.js" defer></script>
+</body>
+</html>
